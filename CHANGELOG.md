@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add M008, Shadows and Surface Elevation.
 - Add M006, Status Badges in Data Tables, and M007, Color Hierarchy.
 
 ## 0.1.0 — 2026-12-08

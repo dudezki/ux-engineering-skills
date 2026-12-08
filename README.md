@@ -13,6 +13,7 @@ One unified AI coding-agent skill containing modular UI/UX engineering methods, 
 | M005 | Team & Access Management |
 | M006 | Status Badges in Data Tables |
 | M007 | Color Hierarchy |
+| M008 | Shadows and Surface Elevation |
 
 All methods are part of one skill. Each reference in `ux-engineering/references/` can be consulted independently.
 
