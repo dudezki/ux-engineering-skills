@@ -11,6 +11,8 @@ One unified AI coding-agent skill containing modular UI/UX engineering methods, 
 | M003 | Spatial Consistency |
 | M004 | Perceptual Color Interpolation |
 | M005 | Team & Access Management |
+| M006 | Status Badges in Data Tables |
+| M007 | Color Hierarchy |
 
 Each video contributes a **method** to the existing skill, not a separate skill package. Each method can be consulted independently via `ux-engineering/references/`.
 
@@ -30,10 +32,10 @@ Open the project in your agent and ask it to apply `ux-engineering`.
 
 ## Usage
 
-Ask the coding assistant to apply the `ux-engineering` skill when designing, implementing, or auditing UI. It selects the relevant methods; it should not apply all five methods to every task.
+Ask the coding assistant to apply the `ux-engineering` skill when designing, implementing, or auditing UI. It selects the relevant methods; it should not apply every method to every task.
 
 Example: “Audit this account settings page with the ux-engineering skill. Focus on team roles, pending invitations, last-owner safety, and spacing consistency.”
 
 ## Status
 
-Version 0.1.0 contains five original written methods based on the source lessons. Installation is manual.
+The references contain original written guidance based on the source lessons. Installation is manual.

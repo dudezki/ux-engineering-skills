@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add M006, Status Badges in Data Tables, and M007, Color Hierarchy.
+
 ## 0.1.0 — 2026-12-08
 
 - Establish single `ux-engineering` skill with method-based references.
