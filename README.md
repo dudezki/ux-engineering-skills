@@ -41,3 +41,7 @@ Example: “Audit this account settings page with the ux-engineering skill. Focu
 ## Status
 
 Installation is manual.
+
+## Contributing
+
+Improvements, new methods, and real-world cases are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, and follow the [Code of Conduct](CODE_OF_CONDUCT.md). Report security issues privately as described in [SECURITY.md](SECURITY.md).
