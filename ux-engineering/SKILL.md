@@ -34,4 +34,3 @@ One unified skill with independently consultable UX methods. Apply only the rele
 - Treat access permissions, seat availability, and ownership protection as **server-enforced invariants**, not just UI choices.
 - Follow established accessibility requirements and test with touch, keyboard, and pointer input as appropriate.
 - Prefer progressive enhancement and feature detection to assuming platform support.
-- Do not copy video material or proprietary code; the references are original technical formulations inspired by the user's lesson summaries.

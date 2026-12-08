@@ -10,5 +10,3 @@ Several colors compete for attention on a screen, or the primary action blends i
 2. Count the elements using the accent. Try three or fewer in a representative viewport, then check whether each placement earns that emphasis. Preserve semantic colors for states and visible focus indicators.
 3. If neutral surfaces feel disconnected, try tinting them lightly toward the existing palette. Keep distinct surfaces and boundaries legible in each theme.
 4. Blur or squint at a screenshot. Check whether the intended region or action still attracts attention first. View the original at actual size to verify text and control contrast.
-
-[Source lesson by Design Motion](https://www.facebook.com/reel/2353636352127882)

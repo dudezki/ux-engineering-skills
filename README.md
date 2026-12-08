@@ -14,7 +14,7 @@ One unified AI coding-agent skill containing modular UI/UX engineering methods, 
 | M006 | Status Badges in Data Tables |
 | M007 | Color Hierarchy |
 
-Each video contributes a **method** to the existing skill, not a separate skill package. Each method can be consulted independently via `ux-engineering/references/`.
+All methods are part of one skill. Each reference in `ux-engineering/references/` can be consulted independently.
 
 ## Installation (manual)
 
@@ -38,4 +38,4 @@ Example: “Audit this account settings page with the ux-engineering skill. Focu
 
 ## Status
 
-The references contain original written guidance based on the source lessons. Installation is manual.
+Installation is manual.
