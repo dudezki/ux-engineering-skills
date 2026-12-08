@@ -2,8 +2,8 @@
 
 ## Unreleased
 
+- Add a three-color palette starting point to M007, Color Hierarchy.
 - Add M009, Primary Button Design.
-
 - Add M008, Shadows and Surface Elevation.
 - Add M006, Status Badges in Data Tables, and M007, Color Hierarchy.
 
