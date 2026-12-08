@@ -6,16 +6,7 @@ Several colors compete for attention on a screen, or the primary action blends i
 
 ## Method
 
-1. Assign palette roles before styling individual elements. Let the dominant color cover most of the surface, use supporting colors to organize regions, and reserve the accent for the highest-priority elements. Evaluate the visual weight across the viewport.
+1. Assign three palette roles before styling individual elements. Use an understated base on the main canvas and a second understated color to distinguish supporting surfaces such as panels. Reserve a contrasting accent for the highest-priority action or focal point.
 2. Count the elements using the accent. Try three or fewer in a representative viewport, then check whether each placement earns that emphasis. Preserve semantic colors for states and visible focus indicators.
 3. If neutral surfaces feel disconnected, try tinting them lightly toward the existing palette. Keep distinct surfaces and boundaries legible in each theme.
-4. Blur or squint at a screenshot. Check whether the intended region or action still attracts attention first. View the original at actual size to verify text and control contrast.
-
-## Three-color starting point
-
-Choose two understated colors for the base and supporting surfaces. Use the base
-across the main canvas and the second to distinguish sections or panels. Add a
-third color with enough contrast against both surfaces to draw attention to one
-priority, such as the primary call to action. Check the palette on a composed
-screen, including any photography, and verify text and control contrast on
-each background where the accent appears.
+4. Blur or squint at a screenshot. Check whether the intended region or action still attracts attention first. Review the full composition, including photography. At actual size, check accent visibility and verify text and control contrast against every background where the accent appears.
