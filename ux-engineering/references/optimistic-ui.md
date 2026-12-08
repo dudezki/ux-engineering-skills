@@ -22,3 +22,5 @@ A low-risk, reversible mutation (likes, checkboxes, ordering, simple preferences
 - Is unconfirmed state distinguishable from saved state?
 - Are retry limits, concurrency, rollback, and user-visible errors accounted for?
 - Are risky operations server-confirmed before displaying completion?
+
+[Source lesson by Design Motion](https://www.facebook.com/reel/1744678336990827)
