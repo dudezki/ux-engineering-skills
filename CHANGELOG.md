@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Apply the three-color palette guidance in M007, Color Hierarchy, and M009, Primary Button Design.
+- Apply the three-color palette guidance in M007, Color Hierarchy, and M009, Primary Button Design. M007 includes a muted brand color, neutral, and vivid accent example.
 - Add M009, Primary Button Design.
 - Add M008, Shadows and Surface Elevation.
 - Add M006, Status Badges in Data Tables, and M007, Color Hierarchy.
