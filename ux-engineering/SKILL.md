@@ -1,6 +1,6 @@
 ---
 name: ux-engineering
-description: Apply principled, production-oriented UI/UX engineering practices to design, implement, and audit web applications. Use for interactions, layout density, spatial consistency, color transitions, palette hierarchy, surface elevation, status badges, and team access administration.
+description: Apply principled, production-oriented UI/UX engineering practices to design, implement, and audit web applications. Use for interactions, layout density, spatial consistency, typography, color transitions, palette hierarchy, surface elevation, status badges, and team access administration.
 ---
 
 # UX Engineering
@@ -28,6 +28,7 @@ One unified skill with independently consultable UX methods. Apply only the rele
 | M007 | [Color Hierarchy](references/color-hierarchy.md) | Assigning dominant, supporting, and accent colors across a screen. |
 | M008 | [Shadows and Surface Elevation](references/shadows-and-surface-elevation.md) | Defining shadow tokens or separating surfaces across themes. |
 | M009 | [Primary Button Design](references/primary-button-design.md) | Designing or auditing the primary action in a form, dialog, or screen. |
+| M010 | [Interface Typography](references/interface-typography.md) | Choosing fonts, defining type scales, or verifying font delivery. |
 
 ## Cross-cutting rules
 

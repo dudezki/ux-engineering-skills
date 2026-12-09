@@ -15,6 +15,7 @@ One unified AI coding-agent skill containing modular UI/UX engineering methods, 
 | M007 | Color Hierarchy |
 | M008 | Shadows and Surface Elevation |
 | M009 | Primary Button Design |
+| M010 | Interface Typography |
 
 All methods are part of one skill. Each reference in `ux-engineering/references/` can be consulted independently.
 
